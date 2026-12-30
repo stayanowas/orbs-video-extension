@@ -7,8 +7,6 @@
 
 L’extension agit sur une vidéo de quête que tu as lancée dans Chrome. Elle tente de maintenir la lecture quand tu changes d’onglet. Elle ne lance aucune quête et ne récupère aucune récompense à ta place.
 
-> [!WARNING]
-> Projet indépendant, sans affiliation avec Discord. [Discord prévoit une pause quand tu changes de fenêtre](https://support.discord.com/hc/en-us/articles/22225719947543-Discord-Quests-FAQ) et [interdit la simulation de l’accomplissement des quêtes](https://discord.com/safety/platform-manipulation-policy-explainer). L’utilisation de cet outil peut entraîner des sanctions. Aucun crédit de progression ni aucune récompense ne sont garantis.
 
 ## Installation sur Windows
 
