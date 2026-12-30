@@ -1,0 +1,57 @@
+<Border xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Width="536" Background="#F5F6FC" TextElement.FontFamily="Segoe UI" TextElement.FontSize="14" TextElement.Foreground="#1C223E" UseLayoutRounding="True">
+ <Border.Resources>
+  <Style TargetType="Button">
+   <Setter Property="Background" Value="#E9E8FC"/><Setter Property="Foreground" Value="#4333A8"/>
+   <Setter Property="Padding" Value="14,10"/><Setter Property="FontWeight" Value="SemiBold"/><Setter Property="Cursor" Value="Hand"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button">
+    <Border Name="Surface" Background="{TemplateBinding Background}" CornerRadius="7" Padding="{TemplateBinding Padding}">
+     <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="Center" RecognizesAccessKey="True"/>
+    </Border>
+    <ControlTemplate.Triggers>
+     <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Surface" Property="Opacity" Value=".83"/></Trigger>
+     <Trigger Property="IsPressed" Value="True"><Setter TargetName="Surface" Property="Opacity" Value=".68"/></Trigger>
+     <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="Surface" Property="BorderBrush" Value="#32ACCC"/><Setter TargetName="Surface" Property="BorderThickness" Value="2"/></Trigger>
+    </ControlTemplate.Triggers>
+   </ControlTemplate></Setter.Value></Setter>
+  </Style>
+  <Style x:Key="Step" TargetType="TextBlock">
+   <Setter Property="Foreground" Value="#6741CF"/><Setter Property="FontWeight" Value="Bold"/>
+   <Setter Property="Margin" Value="0,1,14,0"/>
+  </Style>
+ </Border.Resources>
+ <StackPanel>
+  <Border Background="#191937" Padding="25,18">
+   <DockPanel>
+    <Image Name="Logo" Width="54" Height="54" RenderOptions.BitmapScalingMode="HighQuality"/>
+    <Border DockPanel.Dock="Right" VerticalAlignment="Center" Background="#333254" Padding="12,5" CornerRadius="15">
+     <TextBlock Foreground="#E8E6FF" FontSize="13">v1.2.1</TextBlock>
+    </Border>
+    <StackPanel VerticalAlignment="Center" Margin="12,0,0,0">
+     <TextBlock FontWeight="Bold" FontSize="25" Foreground="White">orbs video</TextBlock>
+     <TextBlock Foreground="#C3C2E8" FontSize="13">Extension pour Google Chrome</TextBlock>
+    </StackPanel>
+   </DockPanel>
+  </Border>
+  <StackPanel Margin="26,20,26,21">
+   <TextBlock FontSize="22" FontWeight="SemiBold">Terminer dans Chrome</TextBlock>
+   <TextBlock Name="Status" TextWrapping="Wrap" Foreground="#30596A" Margin="0,5,0,16">Les fichiers sont prêts. Il reste trois étapes.</TextBlock>
+   <Border Background="White" BorderBrush="#E0E2F0" BorderThickness="1" CornerRadius="10" Padding="17,15">
+    <StackPanel>
+     <DockPanel><TextBlock Style="{StaticResource Step}">01</TextBlock><TextBlock TextWrapping="Wrap">Active le <Bold>Mode développeur</Bold> en haut à droite.</TextBlock></DockPanel>
+     <DockPanel Margin="0,13"><TextBlock Style="{StaticResource Step}">02</TextBlock><TextBlock TextWrapping="Wrap">Clique sur <Bold>Charger l’extension non empaquetée</Bold>.</TextBlock></DockPanel>
+     <DockPanel><TextBlock Style="{StaticResource Step}">03</TextBlock><TextBlock TextWrapping="Wrap">Choisis le dossier ci-dessous. Tu peux aussi coller son chemin dans le champ <Bold>Dossier</Bold>, puis valider.</TextBlock></DockPanel>
+    </StackPanel>
+   </Border>
+   <DockPanel Margin="0,15,0,12">
+    <Button Name="Copy" DockPanel.Dock="Right" Margin="10,0,0,0">Copier le chemin</Button>
+    <TextBox Name="Folder" Background="#FFFFFF" BorderBrush="#D9DCEC" BorderThickness="1" IsReadOnly="True" TextWrapping="Wrap" VerticalContentAlignment="Center" Padding="8,6" FontSize="13"/>
+   </DockPanel>
+   <TextBlock TextWrapping="Wrap" Foreground="#505774" FontSize="13" Margin="0,0,0,16">Garde ce dossier sur ton PC. Pour utiliser l’extension, lance une vidéo de quête sur Discord Web puis clique sur l’icône violette.</TextBlock>
+   <DockPanel>
+    <Button Name="Close" DockPanel.Dock="Right" Background="Transparent" Foreground="#454C66">Fermer</Button>
+    <Button Name="Chrome" DockPanel.Dock="Left" Background="#5940CC" Foreground="White" Margin="0,0,8,0">Ouvrir Chrome</Button>
+    <Button Name="Explore" HorizontalAlignment="Left">Voir le dossier</Button>
+   </DockPanel>
+  </StackPanel>
+ </StackPanel>
+</Border>
