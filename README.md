@@ -12,7 +12,7 @@ L’extension agit sur une vidéo de quête que tu as lancée dans Chrome. Elle 
 
 L’assistant fonctionne sur Windows 10 et 11 avec .NET Framework 4.8. Il extrait les fichiers localement et affiche une fenêtre d’aide. Tu gardes la main sur l’ajout de l’extension dans Chrome.
 
-1. Télécharge [OrbsVideo-Setup.exe](https://github.com/stayanowas/orbs-video-extension/releases/download/v1.2.1/OrbsVideo-Setup.exe). L’EXE est **non signé**. Vérifie sa provenance et son empreinte avant de l’exécuter.
+1. Télécharge [OrbsVideo-Setup.exe](https://github.com/stayanowas/orbs-video-extension/releases/download/v1.2.1/OrbsVideo-Setup.exe). L’EXE est **non signé**. 
 2. Ouvre l’assistant, puis clique sur **Copier le chemin** et **Ouvrir Chrome**.
 3. Sur `chrome://extensions/`, active le **Mode développeur**. Clique sur **Charger l’extension non empaquetée**.
 4. Colle le chemin dans le champ **Dossier**, puis valide. Épingle **orbs video** depuis le menu Extensions de Chrome.
